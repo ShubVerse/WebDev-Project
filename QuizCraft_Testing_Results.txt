@@ -1,0 +1,57 @@
+> online-quiz-backend@1.0.0 test
+
+> vitest run
+
+
+
+
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mC:/Users/shubh/OneDrive/Desktop/Online Quiz/backend[39m
+
+
+
+ [32m'[39m tests/api.test.js [2m([22m[2m17 tests[22m[2m)[22m[33m 18280[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-01: Student Registration creates a hashed student account and returns JWT [33m 1526[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-02: Student Login authenticates valid credentials and returns user profile [33m 1228[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-03: Invalid Login rejects wrong password or unknown email with 401 [33m 1216[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-04: Admin Login authenticates administrator role and issues JWT [33m 1143[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-05: Admin Authorization blocks student tokens from admin endpoints with 403 [33m 869[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-06: Quiz Creation allows admin to create quiz with auto-computed totalMarks [33m 1010[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-07: Quiz Editing updates metadata, publish state, and questions [33m 1033[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-08: Quiz Deletion removes quiz and cleans up associated attempts [33m 875[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-09: Quiz Listing hides unpublished drafts from students and supports filters [33m 853[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-10: Quiz Attempt starts securely without leaking correctAnswer or explanation [33m 1053[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-11: Answer Submission saves mid-quiz progress and finalizes attempt on submit [33m 932[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-12: Automatic Score Calculation evaluates marks, percentage, and pass/fail on server [33m 865[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-13: Result Display provides detailed question review and student history after submission [33m 1050[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-14: Duplicate Submission Prevention rejects second submit on same attempt with 409 [33m 936[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-15: Protected API Routes reject unauthenticated requests with 401 [33m 987[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-16: Input Validation rejects malformed registration, quiz payloads, and contact forms [33m 981[2mms[22m[39m
+
+   [33m[2m'[22m[39m QuizCraft Complete 17-Case Verification Suite[2m > [22mTC-17: Error Handling returns structured 400/404 responses for invalid IDs and unknown routes [33m 940[2mms[22m[39m
+
+
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+
+[2m      Tests [22m [1m[32m17 passed[39m[22m[90m (17)[39m
+
+[2m   Start at [22m 19:06:33
+
+[2m   Duration [22m 28.14s[2m (transform 455ms, setup 0ms, collect 8.07s, tests 18.28s, environment 0ms, prepare 858ms)[22m
