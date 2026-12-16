@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QuizCraft — Online Quiz Application
 
 A full-stack, production-ready Online Quiz Application built with **React.js (Vite)**, **Node.js**, **Express.js**, and **MongoDB Atlas (Mongoose)**. Designed for timed multiple-choice assessments, tamper-proof server-side grading, student performance tracking, and administrative quiz/question management.
@@ -261,3 +262,4 @@ _Add production screenshots of the Landing Page, Student Dashboard, Timed Quiz I
 - CSV / PDF export for instructor gradebooks.
 - Scheduled quiz availability windows (`opensAt` / `closesAt`).
 - Multi-instructor team workspaces and question bank tags.
+
